@@ -1566,6 +1566,10 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 
 ---
 
+## Related Lists
+
+- [Awesome OpenClaw Resources](https://github.com/SebConejo/awesome-openclaw-resources) - Curated list of open source projects, tools, tutorials, podcasts, and content creators for OpenClaw.
+
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
